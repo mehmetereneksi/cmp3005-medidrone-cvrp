@@ -1,0 +1,13 @@
+parameter_type,param_value,mean_cost,best_cost,std_cost,mean_gap_pct
+tabu_tenure,3,1402.00,1402.00,0.00,3.55
+tabu_tenure,6,1380.00,1380.00,0.00,1.92
+tabu_tenure,12,1380.00,1380.00,0.00,1.92
+tabu_tenure,20,1361.00,1354.00,8.10,0.52
+tabu_tenure,35,1358.40,1354.00,2.42,0.32
+tabu_tenure,55,1404.00,1404.00,0.00,3.69
+ga_mutation_rate,0.00,1358.20,1354.00,2.86,0.31
+ga_mutation_rate,0.05,1360.60,1358.00,3.32,0.49
+ga_mutation_rate,0.15,1357.20,1354.00,1.60,0.24
+ga_mutation_rate,0.25,1356.40,1354.00,1.96,0.18
+ga_mutation_rate,0.45,1357.20,1354.00,1.60,0.24
+ga_mutation_rate,0.70,1357.20,1354.00,1.60,0.24

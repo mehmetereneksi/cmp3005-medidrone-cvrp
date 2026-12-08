@@ -1,0 +1,7 @@
+penalty_P,algorithm,total_cost,euclidean_only_cost,routes,routes_crossing_strait,mixed_side_routes,edge_crossings
+0,Clarke-Wright,12873.94,12873.94,15,10,3,20
+0,Memetic-GA,12389.84,12389.84,15,10,3,20
+0,Tabu-Search,12632.61,12632.61,15,10,3,20
+150,Clarke-Wright,15884.06,12884.06,16,10,2,20
+150,Memetic-GA,15004.52,12304.52,15,9,1,18
+150,Tabu-Search,15328.26,12628.26,15,9,1,18

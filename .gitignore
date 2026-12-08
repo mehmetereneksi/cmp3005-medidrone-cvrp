@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.obj
+*.out
+build/
+docs/.edge_tmp*
+docs/*.html
+plots/png/
+scripts/
+*.docx

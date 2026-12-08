@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="95" y="60" width="740" height="405" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="465" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Parameter Sensitivity on A-n60-k9: Memetic GA Mutation Rate vs. Mean Gap</text>
+<line x1="95" y1="60" x2="95" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="465" x2="835" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<text x="95" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0.00</text>
+<text x="85" y="469" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0.15</text>
+<line x1="243" y1="60" x2="243" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="384" x2="835" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<text x="243" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0.14</text>
+<text x="85" y="388" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0.22</text>
+<line x1="391" y1="60" x2="391" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="303" x2="835" y2="303" stroke="#e2e8f0" stroke-width="1"/>
+<text x="391" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0.28</text>
+<text x="85" y="307" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0.30</text>
+<line x1="539" y1="60" x2="539" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="222" x2="835" y2="222" stroke="#e2e8f0" stroke-width="1"/>
+<text x="539" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0.42</text>
+<text x="85" y="226" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0.37</text>
+<line x1="687" y1="60" x2="687" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="141" x2="835" y2="141" stroke="#e2e8f0" stroke-width="1"/>
+<text x="687" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0.56</text>
+<text x="85" y="145" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0.44</text>
+<line x1="835" y1="60" x2="835" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="60" x2="835" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="835" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0.70</text>
+<text x="85" y="64" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0.51</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="95,287.438 147.857,87.931 253.571,370.567 359.286,437.069 570.714,370.567 835,370.567 "/>
+<circle cx="95" cy="287.438" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="147.857" cy="87.931" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="253.571" cy="370.567" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="359.286" cy="437.069" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="570.714" cy="370.567" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="835" cy="370.567" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="465" y="510" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Mutation Rate (p_m)</text>
+<text transform="translate(22,262.5) rotate(-90)" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Mean Gap to BKS (%)</text>
+<line x1="95" y1="536" x2="117" y2="536" stroke="#2563eb" stroke-width="3"/>
+<text x="123" y="540" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Memetic GA: Mutation Rate vs Mean Gap (%)</text>
+</svg>

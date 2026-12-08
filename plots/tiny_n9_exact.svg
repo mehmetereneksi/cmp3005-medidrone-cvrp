@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 820" width="920" height="820">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="70" y="60" width="350" height="700" fill="#f0f7ff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="420" y="60" width="350" height="700" fill="#fff7ed" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="420" y1="60" x2="420" y2="760" stroke="#0284c7" stroke-width="3" stroke-dasharray="8,6"/>
+<text x="420" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Tiny-n9-seed4934 Exact Optimum (Cost = 3736, Routes = 3)</text>
+<text x="245" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e40af">European Side (x &lt; 500)</text>
+<text x="595" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#9a3412">Asian Side (x &gt;= 500)</text>
+<text x="428" y="745" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0284c7">Bosphorus (x = 500, P = 150)</text>
+<line x1="420" y1="410" x2="341.463" y2="219.873" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="341.463" y1="219.873" x2="173.516" y2="339.922" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="173.516" y1="339.922" x2="189.647" y2="364.037" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="189.647" y1="364.037" x2="209.751" y2="377.409" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="209.751" y1="377.409" x2="420" y2="410" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="420" y1="410" x2="184.058" y2="552.815" stroke="#dc2626" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="184.058" y1="552.815" x2="188.01" y2="600.31" stroke="#dc2626" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="188.01" y1="600.31" x2="420" y2="410" stroke="#dc2626" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="420" y1="410" x2="534.768" y2="506.375" stroke="#16a34a" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="534.768" y1="506.375" x2="532.271" y2="372.575" stroke="#16a34a" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="532.271" y1="372.575" x2="670.804" y2="158.545" stroke="#16a34a" stroke-width="1.8" stroke-opacity="0.78"/>
+<line x1="670.804" y1="158.545" x2="420" y2="410" stroke="#16a34a" stroke-width="1.8" stroke-opacity="0.78"/>
+<circle cx="173.516" cy="339.922" r="4.45" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="188.01" cy="600.31" r="4.3" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="189.647" cy="364.037" r="6.7" fill="#16a34a" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="670.804" cy="158.545" r="4.6" fill="#9333ea" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="532.271" cy="372.575" r="7.3" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="209.751" cy="377.409" r="7.45" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="184.058" cy="552.815" r="7.15" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="341.463" cy="219.873" r="4.45" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="534.768" cy="506.375" r="7.3" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="412" y="402" width="16" height="16" fill="#facc15" stroke="#0f172a" stroke-width="2.2"/>
+<text x="432" y="414" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Depot (500,500)</text>
+<text x="70" y="782" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">0</text>
+<text x="58" y="764" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">0</text>
+<text x="245" y="782" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">250</text>
+<text x="58" y="589" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">250</text>
+<text x="420" y="782" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">500</text>
+<text x="58" y="414" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">500</text>
+<text x="595" y="782" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">750</text>
+<text x="58" y="239" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">750</text>
+<text x="770" y="782" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">1000</text>
+<text x="58" y="64" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">1000</text>
+<text x="70" y="805" font-family="Arial, sans-serif" font-size="12" fill="#334155">Legend: Yellow Square = Central Lab (Depot) | Colored Circles = Clustered Clinics (C1..C5) | Gray Circles = Uniform Random Clinics (20%) | Circle Size = Demand q_i</text>
+</svg>

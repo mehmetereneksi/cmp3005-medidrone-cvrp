@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="95" y="60" width="740" height="405" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="465" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Task 6: Empirical Time per Iteration vs. Problem Size n (Log-Log Scale)</text>
+<line x1="95" y1="60" x2="95" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="465" x2="835" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<text x="95" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">50</text>
+<text x="85" y="469" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">10^-3.0</text>
+<line x1="243" y1="60" x2="243" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="384" x2="835" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<text x="243" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">82</text>
+<text x="85" y="388" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">10^-1.8</text>
+<line x1="391" y1="60" x2="391" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="303" x2="835" y2="303" stroke="#e2e8f0" stroke-width="1"/>
+<text x="391" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">135</text>
+<text x="85" y="307" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">10^-0.7</text>
+<line x1="539" y1="60" x2="539" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="222" x2="835" y2="222" stroke="#e2e8f0" stroke-width="1"/>
+<text x="539" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">222</text>
+<text x="85" y="226" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">10^0.4</text>
+<line x1="687" y1="60" x2="687" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="141" x2="835" y2="141" stroke="#e2e8f0" stroke-width="1"/>
+<text x="687" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">365</text>
+<text x="85" y="145" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">10^1.6</text>
+<line x1="835" y1="60" x2="835" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="60" x2="835" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="835" y="485" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#334155">600</text>
+<text x="85" y="64" font-family="Arial, sans-serif" font-size="11" text-anchor="end" fill="#334155">10^2.7</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.4" points="95,437.069 301.418,427.597 422.164,417.93 507.836,409.31 628.582,396.042 714.253,386.688 835,375.099 "/>
+<circle cx="95" cy="437.069" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<circle cx="301.418" cy="427.597" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.164" cy="417.93" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<circle cx="507.836" cy="409.31" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<circle cx="628.582" cy="396.042" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<circle cx="714.253" cy="386.688" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<circle cx="835" cy="375.099" r="3.8" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="95,386.689 301.418,354.968 422.164,334.976 507.836,325.086 628.582,303.071 714.253,289.717 835,270.964 "/>
+<circle cx="95" cy="386.689" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="301.418" cy="354.968" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.164" cy="334.976" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="507.836" cy="325.086" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="628.582" cy="303.071" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="714.253" cy="289.717" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="835" cy="270.964" r="3.8" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.4" points="95,384.923 301.418,342.913 422.164,316.275 507.836,297.53 628.582,269.916 714.253,250.189 835,222.746 "/>
+<circle cx="95" cy="384.923" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="301.418" cy="342.913" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.164" cy="316.275" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="507.836" cy="297.53" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="628.582" cy="269.916" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="714.253" cy="250.189" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="835" cy="222.746" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<polyline fill="none" stroke="#9333ea" stroke-width="2.4" stroke-dasharray="7,5" points="95,336.959 301.418,269.905 422.164,232.527 507.836,200.71 628.582,159.271 714.253,132.155 835,87.931 "/>
+<circle cx="95" cy="336.959" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<circle cx="301.418" cy="269.905" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.164" cy="232.527" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<circle cx="507.836" cy="200.71" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<circle cx="628.582" cy="159.271" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<circle cx="714.253" cy="132.155" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<circle cx="835" cy="87.931" r="3.8" fill="#9333ea" stroke="#ffffff" stroke-width="1"/>
+<text x="465" y="510" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Number of Customers n (log10 scale)</text>
+<text transform="translate(22,262.5) rotate(-90)" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Time per Iteration in ms (log10 scale)</text>
+<line x1="95" y1="524" x2="117" y2="524" stroke="#16a34a" stroke-width="3"/>
+<text x="123" y="528" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1e293b">Pure GA Step (Split DP, O(n*L))</text>
+<line x1="480" y1="524" x2="502" y2="524" stroke="#2563eb" stroke-width="3"/>
+<text x="508" y="528" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1e293b">Memetic GA Step (Split+LS, O(n^2))</text>
+<line x1="95" y1="544" x2="117" y2="544" stroke="#dc2626" stroke-width="3"/>
+<text x="123" y="548" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1e293b">TS Iter w/ O(1) Delta Eval (O(n^2))</text>
+<line x1="480" y1="544" x2="502" y2="544" stroke="#9333ea" stroke-width="3" stroke-dasharray="7,5"/>
+<text x="508" y="548" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1e293b">TS Iter w/ Naive O(n) Eval (O(n^3))</text>
+</svg>
